@@ -1,0 +1,589 @@
+{
+  "carousel_images": [
+    {
+      "id": 1,
+      "image_url": "assets_images/banners/main_banner_1.jpg",
+      "display_order": 1
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "3D Printable Models & Tools",
+      "image_url": "assets_images/categories/category_1.jpg"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "category_id": 1,
+      "name": "Parcel Opener – Safe, Durable & Blade-Free",
+      "price": 1500,
+      "image_url": "assets_images/model_1/model_1_main_img.webp",
+      "is_featured": true,
+      "is_best_seller": false,
+      "description": "A high-quality 3D printable model....",
+      "specs": {
+        "material": "PLA / PETG",
+        "supports": "Check description",
+        "print_time": "Varies"
+      },
+      "gallery": [
+        "assets_images/model_1/model_1_gallery_1.webp",
+        "assets_images/model_1/model_1_gallery_2.webp",
+        "assets_images/model_1/model_1_gallery_3.webp",
+        "assets_images/model_1/model_1_gallery_4.webp"
+      ],
+      "rating": 4.4,
+      "reviews_count": 7,
+      "reviews": [
+        {
+          "author": "PrintMaster",
+          "rating": 5,
+          "date": "2026-03-08",
+          "text": "Printed perfectly! Highly recommend."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "category_id": 1,
+      "name": "Flexi Baby Snake - Print in place - No Supports",
+      "price": 1500,
+      "image_url": "assets_images/model_2/model_2_main_img.webp",
+      "is_featured": false,
+      "is_best_seller": false,
+      "description": "A high-quality 3D printable model....",
+      "specs": {
+        "material": "PLA / PETG",
+        "supports": "Check description",
+        "print_time": "Varies"
+      },
+      "gallery": [
+        "assets_images/model_2/model_2_gallery_1.webp",
+        "assets_images/model_2/model_2_gallery_2.webp",
+        "assets_images/model_2/model_2_gallery_3.webp",
+        "assets_images/model_2/model_2_gallery_4.webp"
+      ],
+      "rating": 4.8,
+      "reviews_count": 42,
+      "reviews": [
+        {
+          "author": "PrintMaster",
+          "rating": 5,
+          "date": "2026-03-08",
+          "text": "Printed perfectly! Highly recommend."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "category_id": 1,
+      "name": "Wall Hook - Invisible Mounting",
+      "price": 1500,
+      "image_url": "assets_images/model_3/model_3_main_img.webp",
+      "is_featured": false,
+      "is_best_seller": false,
+      "description": "A high-quality 3D printable model....",
+      "specs": {
+        "material": "PLA / PETG",
+        "supports": "Check description",
+        "print_time": "Varies"
+      },
+      "gallery": [
+        "assets_images/model_3/model_3_gallery_1.webp",
+        "assets_images/model_3/model_3_gallery_2.webp",
+        "assets_images/model_3/model_3_gallery_3.webp",
+        "assets_images/model_3/model_3_gallery_4.webp"
+      ],
+      "rating": 4.3,
+      "reviews_count": 47,
+      "reviews": [
+        {
+          "author": "PrintMaster",
+          "rating": 5,
+          "date": "2026-03-08",
+          "text": "Printed perfectly! Highly recommend."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "category_id": 1,
+      "name": "Folding Wall Hook",
+      "price": 1299,
+      "image_url": "assets_images/model_4/model_4_main_img.webp",
+      "is_featured": false,
+      "is_best_seller": false,
+      "description": "A high-quality 3D printable model....",
+      "specs": {
+        "material": "PLA / PETG",
+        "supports": "Check description",
+        "print_time": "Varies"
+      },
+      "gallery": [
+        "assets_images/model_4/model_4_gallery_1.webp",
+        "assets_images/model_4/model_4_gallery_2.webp",
+        "assets_images/model_4/model_4_gallery_3.webp",
+        "assets_images/model_4/model_4_gallery_4.webp"
+      ],
+      "rating": 4.7,
+      "reviews_count": 7,
+      "reviews": [
+        {
+          "author": "PrintMaster",
+          "rating": 5,
+          "date": "2026-03-08",
+          "text": "Printed perfectly! Highly recommend."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "category_id": 1,
+      "name": "Silicone Caulking Tool",
+      "price": 1299,
+      "image_url": "assets_images/model_5/model_5_main_img.webp",
+      "is_featured": false,
+      "is_best_seller": false,
+      "description": "A high-quality 3D printable model....",
+      "specs": {
+        "material": "PLA / PETG",
+        "supports": "Check description",
+        "print_time": "Varies"
+      },
+      "gallery": [
+        "assets_images/model_5/model_5_gallery_1.webp",
+        "assets_images/model_5/model_5_gallery_2.webp",
+        "assets_images/model_5/model_5_gallery_3.webp",
+        "assets_images/model_5/model_5_gallery_4.webp"
+      ],
+      "rating": 5.0,
+      "reviews_count": 43,
+      "reviews": [
+        {
+          "author": "PrintMaster",
+          "rating": 5,
+          "date": "2026-03-08",
+          "text": "Printed perfectly! Highly recommend."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "category_id": 1,
+      "name": "Dragon Egg Twist Fidget",
+      "price": 1500,
+      "image_url": "https://media.printables.com/media/prints/8dce4e52-aab7-4f86-9a8f-8a0679d16097/images/12160717_3ef68c27-c64a-4f0a-9290-10dedaef0615_28fe1a97-2dfb-4843-913e-ec9e797bdf71/thumbs/inside/1600x1200/jpeg/img_5671-copy.webp",
+      "is_featured": true,
+      "is_best_seller": false,
+      "description": "A high-quality 3D printable model....",
+      "specs": {
+        "material": "PLA / PETG",
+        "supports": "Check description",
+        "print_time": "Varies"
+      },
+      "gallery": [
+        "https://media.printables.com/media/prints/8dce4e52-aab7-4f86-9a8f-8a0679d16097/images/12160717_3ef68c27-c64a-4f0a-9290-10dedaef0615_28fe1a97-2dfb-4843-913e-ec9e797bdf71/thumbs/inside/1600x1200/jpeg/img_5671-copy.webp",
+        "https://media.printables.com/media/prints/acefc01b-ab95-4a67-9a2d-13008e42deef/previews/thumbs/inside/1600x1200/png/2db84825-9f1b-45b2-9270-c4501a5bc431.webp",
+        "https://media.printables.com/media/prints/5768ad1d-b819-4b7d-9109-a462116bb514/images/12160718_a47af1f9-abf1-4a86-80d8-66806c5ddaac_97984115-4fc1-4e38-bccb-29d3cbc41b79/thumbs/inside/1600x1200/jpeg/img_5678-copy.webp",
+        "https://media.printables.com/media/prints/066fb744-734f-44fd-899e-bce71522887e/images/12160748_581218ab-bf13-4042-bbef-7ff08d4e9069_8bb211b3-4305-4503-b8ca-d7cf367b0145/thumbs/inside/1600x1200/png/dragonegg.webp"
+      ],
+      "rating": 5.0,
+      "reviews_count": 6,
+      "reviews": [
+        {
+          "author": "PrintMaster",
+          "rating": 5,
+          "date": "2026-03-08",
+          "text": "Printed perfectly! Highly recommend."
+        }
+      ],
+      "source_url": "https://www.printables.com/model/1616812-dragon-egg-twist-fidget"
+    },
+    {
+      "id": 7,
+      "category_id": 1,
+      "name": "Heavy Duty 5mm Shelf Pin / Peg (L-Shape Support Bracket) metric",
+      "price": 499,
+      "image_url": "https://media.printables.com/media/prints/8c9ce67d-875f-413d-a732-16b595f9dfdc/images/12225061_471445ba-a18a-4b4b-9ba9-b8edd6b820dc_7888ae69-3c44-4bce-a940-db63a7edda95/thumbs/inside/1600x1200/png/coverphotometric.webp",
+      "is_featured": false,
+      "is_best_seller": false,
+      "description": "A high-quality 3D printable model....",
+      "specs": {
+        "material": "PLA / PETG",
+        "supports": "Check description",
+        "print_time": "Varies"
+      },
+      "gallery": [
+        "https://media.printables.com/media/prints/8c9ce67d-875f-413d-a732-16b595f9dfdc/images/12225061_471445ba-a18a-4b4b-9ba9-b8edd6b820dc_7888ae69-3c44-4bce-a940-db63a7edda95/thumbs/inside/1600x1200/png/coverphotometric.webp",
+        "https://media.printables.com/media/prints/aa9e5e67-83f7-4e2b-8825-17769e5b9e8b/previews/thumbs/inside/1600x1200/png/c1a50ad7-cd1e-4310-91a4-fd61ff7c30a6.webp",
+        "https://media.printables.com/media/prints/c5156945-ac02-424b-b038-16a7f6961d69/images/12126675_e6809808-6635-479e-bdad-ed943dcb3e5d_d0b71de4-9a1a-4693-8c0c-06ec2eaf5b68/thumbs/inside/1600x1200/png/20260222_161543.webp",
+        "https://media.printables.com/media/prints/2c2e6ee8-eeaa-450f-affa-a2fa31b1fcd3/images/12126674_27ff1e82-43be-449f-a151-f4f48978b1b2_2c2d95cb-4406-430a-bd21-9f2b6bebea9e/thumbs/inside/1600x1200/jpg/20260222_160916.webp"
+      ],
+      "rating": 4.3,
+      "reviews_count": 24,
+      "reviews": [
+        {
+          "author": "PrintMaster",
+          "rating": 5,
+          "date": "2026-03-08",
+          "text": "Printed perfectly! Highly recommend."
+        }
+      ],
+      "source_url": "https://www.printables.com/model/1611854-heavy-duty-5mm-shelf-pin-peg-l-shape-support-brack"
+    },
+    {
+      "id": 8,
+      "category_id": 1,
+      "name": "Unknown Product 8",
+      "price": 899,
+      "image_url": "https://media.printables.com/media/prints/8a2a9431-8663-4fd9-854b-6c89b4e71ca6/images/11979981_62b5c812-a867-44b3-93ea-02d3f4ee8ca4_2c915bbb-3243-420c-84fe-000e60ee0091/thumbs/inside/1600x1200/jpg/20260208_215649204_ios.webp",
+      "is_featured": false,
+      "is_best_seller": true,
+      "description": "A high-quality 3D printable model....",
+      "specs": {
+        "material": "PLA / PETG",
+        "supports": "Check description",
+        "print_time": "Varies"
+      },
+      "gallery": [
+        "assets_images/model_8/model_8_gallery_1.webp",
+        "assets_images/model_8/model_8_gallery_2.webp",
+        "assets_images/model_8/model_8_gallery_3.webp",
+        "assets_images/model_8/model_8_gallery_4.webp"
+      ],
+      "rating": 4.4,
+      "reviews_count": 9,
+      "reviews": [
+        {
+          "author": "PrintMaster",
+          "rating": 5,
+          "date": "2026-03-08",
+          "text": "Printed perfectly! Highly recommend."
+        }
+      ],
+      "source_url": "https://www.printables.com/model/1591944-skadis-hexagon-board-with-interconnection-system"
+    },
+    {
+      "id": 9,
+      "category_id": 1,
+      "name": "Unknown Product 9",
+      "price": 899,
+      "image_url": "assets_images/model_9/model_9_main_img.webp",
+      "is_featured": false,
+      "is_best_seller": false,
+      "description": "A high-quality 3D printable model....",
+      "specs": {
+        "material": "PLA / PETG",
+        "supports": "Check description",
+        "print_time": "Varies"
+      },
+      "gallery": [
+        "assets_images/model_9/model_9_gallery_1.webp",
+        "assets_images/model_9/model_9_gallery_2.webp",
+        "assets_images/model_9/model_9_gallery_3.webp",
+        "assets_images/model_9/model_9_gallery_4.webp"
+      ],
+      "rating": 4.9,
+      "reviews_count": 48,
+      "reviews": [
+        {
+          "author": "PrintMaster",
+          "rating": 5,
+          "date": "2026-03-08",
+          "text": "Printed perfectly! Highly recommend."
+        }
+      ],
+      "source_url": "https://www.printables.com/model/1610545-fluffy-tail-cute-flexi-fox-with-toy-keychain"
+    },
+    {
+      "id": 10,
+      "category_id": 1,
+      "name": "Detergent Cup and Cup Holder",
+      "price": 499,
+      "image_url": "assets_images/model_10/model_10_main_img.webp",
+      "is_featured": false,
+      "is_best_seller": true,
+      "description": "A high-quality 3D printable model....",
+      "specs": {
+        "material": "PLA / PETG",
+        "supports": "Check description",
+        "print_time": "Varies"
+      },
+      "gallery": [
+        "assets_images/model_10/model_10_gallery_1.webp",
+        "assets_images/model_10/model_10_gallery_2.webp",
+        "assets_images/model_10/model_10_gallery_3.webp",
+        "assets_images/model_10/model_10_gallery_4.webp"
+      ],
+      "rating": 4.6,
+      "reviews_count": 6,
+      "reviews": [
+        {
+          "author": "PrintMaster",
+          "rating": 5,
+          "date": "2026-03-08",
+          "text": "Printed perfectly! Highly recommend."
+        }
+      ],
+      "source_url": "https://www.printables.com/model/1593750-detergent-cup-and-cup-holder"
+    },
+    {
+      "id": 11,
+      "category_id": 1,
+      "name": "Unknown Product 11",
+      "price": 1500,
+      "image_url": "https://media.printables.com/media/prints/e0fb77b9-c4fa-46ae-91fd-3689425e9a58/images/12104122_2aa23488-8e87-468f-9dd9-f4b19f72ebcd_99344db8-931f-40a3-a9f4-74e81554c427/thumbs/inside/1600x1200/jpeg/img_3435_preview.webp",
+      "is_featured": true,
+      "is_best_seller": false,
+      "description": "A high-quality 3D printable model....",
+      "specs": {
+        "material": "PLA / PETG",
+        "supports": "Check description",
+        "print_time": "Varies"
+      },
+      "gallery": [
+        "https://media.printables.com/media/prints/e0fb77b9-c4fa-46ae-91fd-3689425e9a58/images/12104122_2aa23488-8e87-468f-9dd9-f4b19f72ebcd_99344db8-931f-40a3-a9f4-74e81554c427/thumbs/inside/1600x1200/jpeg/img_3435_preview.webp",
+        "https://media.printables.com/media/prints/0846091d-f768-4fc6-97c8-d23c7e4553e6/previews/thumbs/inside/1600x1200/png/2fd45817-e0b8-4e4e-a567-a620a7e84da8.webp",
+        "https://media.printables.com/media/prints/baa852e1-6d00-4298-947c-134a45973318/images/12104123_4a037ed9-bc65-40b8-96f4-a6624821bb94_e1e6ef42-3d1f-4af6-bfdf-719b464a1cc8/thumbs/inside/1600x1200/jpeg/img_3434_preview.webp",
+        "https://media.printables.com/media/prints/e0fb77b9-c4fa-46ae-91fd-3689425e9a58/images/12104122_2aa23488-8e87-468f-9dd9-f4b19f72ebcd_99344db8-931f-40a3-a9f4-74e81554c427/thumbs/cover/320x240/jpeg/img_3435_preview.webp"
+      ],
+      "rating": 5.0,
+      "reviews_count": 48,
+      "reviews": [
+        {
+          "author": "PrintMaster",
+          "rating": 5,
+          "date": "2026-03-08",
+          "text": "Printed perfectly! Highly recommend."
+        }
+      ],
+      "source_url": "https://www.printables.com/model/1608874-canvaspicture-hanger-aufhangerhaken-fur-bilderlein"
+    },
+    {
+      "id": 12,
+      "category_id": 1,
+      "name": "Unknown Product 12",
+      "price": 1500,
+      "image_url": "https://media.printables.com/media/prints/689c9401-8480-4d81-91a0-99cae071c49a/images/12030786_82f77919-b695-40b5-9ffa-fb24ecb7e0ee_4f5f5bb8-2372-47fc-b571-2bba104df9ce/thumbs/inside/1600x1200/webp/2024-12-16_0a80858defdba.webp",
+      "is_featured": false,
+      "is_best_seller": false,
+      "description": "A high-quality 3D printable model....",
+      "specs": {
+        "material": "PLA / PETG",
+        "supports": "Check description",
+        "print_time": "Varies"
+      },
+      "gallery": [
+        "https://media.printables.com/media/prints/689c9401-8480-4d81-91a0-99cae071c49a/images/12030786_82f77919-b695-40b5-9ffa-fb24ecb7e0ee_4f5f5bb8-2372-47fc-b571-2bba104df9ce/thumbs/inside/1600x1200/webp/2024-12-16_0a80858defdba.webp",
+        "https://media.printables.com/media/prints/dcb7dbcd-9993-4ae8-bcbc-d0437bf725bb/previews/thumbs/inside/1600x1200/png/e1549a9b-ee08-4217-b02d-bfa1cf4c4d43.webp",
+        "https://media.printables.com/media/prints/689c9401-8480-4d81-91a0-99cae071c49a/images/12030786_82f77919-b695-40b5-9ffa-fb24ecb7e0ee_4f5f5bb8-2372-47fc-b571-2bba104df9ce/thumbs/cover/320x240/webp/2024-12-16_0a80858defdba.webp",
+        "assets_images/model_12/model_12_gallery_4.webp"
+      ],
+      "rating": 4.9,
+      "reviews_count": 17,
+      "reviews": [
+        {
+          "author": "PrintMaster",
+          "rating": 5,
+          "date": "2026-03-08",
+          "text": "Printed perfectly! Highly recommend."
+        }
+      ],
+      "source_url": "https://www.printables.com/model/1598906-turbo-whistle"
+    },
+    {
+      "id": 13,
+      "category_id": 1,
+      "name": "Fluffy Tail Cute Flexi Cat Toy / Keychain",
+      "price": 1299,
+      "image_url": "assets_images/model_13/model_13_main_img.webp",
+      "is_featured": false,
+      "is_best_seller": true,
+      "description": "A high-quality 3D printable model....",
+      "specs": {
+        "material": "PLA / PETG",
+        "supports": "Check description",
+        "print_time": "Varies"
+      },
+      "gallery": [
+        "assets_images/model_13/model_13_gallery_1.webp",
+        "assets_images/model_13/model_13_gallery_2.webp",
+        "assets_images/model_13/model_13_gallery_3.webp",
+        "assets_images/model_13/model_13_gallery_4.webp"
+      ],
+      "rating": 4.5,
+      "reviews_count": 42,
+      "reviews": [
+        {
+          "author": "PrintMaster",
+          "rating": 5,
+          "date": "2026-03-08",
+          "text": "Printed perfectly! Highly recommend."
+        }
+      ],
+      "source_url": "https://www.printables.com/model/1620600-fluffy-tail-cute-flexi-cat-toy-keychain"
+    },
+    {
+      "id": 14,
+      "category_id": 1,
+      "name": "Unknown Product 14",
+      "price": 899,
+      "image_url": "assets_images/model_14/model_14_main_img.webp",
+      "is_featured": false,
+      "is_best_seller": true,
+      "description": "A high-quality 3D printable model....",
+      "specs": {
+        "material": "PLA / PETG",
+        "supports": "Check description",
+        "print_time": "Varies"
+      },
+      "gallery": [
+        "assets_images/model_14/model_14_gallery_1.webp",
+        "assets_images/model_14/model_14_gallery_2.webp",
+        "assets_images/model_14/model_14_gallery_3.webp",
+        "assets_images/model_14/model_14_gallery_4.webp"
+      ],
+      "rating": 4.3,
+      "reviews_count": 47,
+      "reviews": [
+        {
+          "author": "PrintMaster",
+          "rating": 5,
+          "date": "2026-03-08",
+          "text": "Printed perfectly! Highly recommend."
+        }
+      ],
+      "source_url": "https://www.printables.com/model/1601583-phone-stand-herringbone-edge-by-pork3dcom"
+    },
+    {
+      "id": 15,
+      "category_id": 1,
+      "name": "Unknown Product 15",
+      "price": 899,
+      "image_url": "assets_images/model_15/model_15_main_img.webp",
+      "is_featured": false,
+      "is_best_seller": true,
+      "description": "A high-quality 3D printable model....",
+      "specs": {
+        "material": "PLA / PETG",
+        "supports": "Check description",
+        "print_time": "Varies"
+      },
+      "gallery": [
+        "assets_images/model_15/model_15_gallery_1.webp",
+        "assets_images/model_15/model_15_gallery_2.webp",
+        "assets_images/model_15/model_15_gallery_3.webp",
+        "assets_images/model_15/model_15_gallery_4.webp"
+      ],
+      "rating": 5.0,
+      "reviews_count": 33,
+      "reviews": [
+        {
+          "author": "PrintMaster",
+          "rating": 5,
+          "date": "2026-03-08",
+          "text": "Printed perfectly! Highly recommend."
+        }
+      ],
+      "source_url": "https://www.printables.com/model/1609022-tpu-cable-tie-set-6-20-cm-reusable-snap-strap"
+    },
+    {
+      "id": 16,
+      "category_id": 1,
+      "name": "Unknown Product 16",
+      "price": 899,
+      "image_url": "assets_images/model_16/model_16_main_img.webp",
+      "is_featured": false,
+      "is_best_seller": false,
+      "description": "A high-quality 3D printable model....",
+      "specs": {
+        "material": "PLA / PETG",
+        "supports": "Check description",
+        "print_time": "Varies"
+      },
+      "gallery": [
+        "assets_images/model_16/model_16_gallery_1.webp",
+        "assets_images/model_16/model_16_gallery_2.webp",
+        "assets_images/model_16/model_16_gallery_3.webp",
+        "assets_images/model_16/model_16_gallery_4.webp"
+      ],
+      "rating": 4.5,
+      "reviews_count": 13,
+      "reviews": [
+        {
+          "author": "PrintMaster",
+          "rating": 5,
+          "date": "2026-03-08",
+          "text": "Printed perfectly! Highly recommend."
+        }
+      ],
+      "source_url": "https://www.printables.com/model/1609056-anti-vibration-foot"
+    },
+    {
+      "id": 17,
+      "category_id": 1,
+      "name": "Unknown Product 17",
+      "price": 1500,
+      "image_url": "assets_images/model_17/model_17_main_img.webp",
+      "is_featured": false,
+      "is_best_seller": false,
+      "description": "A high-quality 3D printable model....",
+      "specs": {
+        "material": "PLA / PETG",
+        "supports": "Check description",
+        "print_time": "Varies"
+      },
+      "gallery": [
+        "assets_images/model_17/model_17_gallery_1.webp",
+        "assets_images/model_17/model_17_gallery_2.webp",
+        "assets_images/model_17/model_17_gallery_3.webp",
+        "assets_images/model_17/model_17_gallery_4.webp"
+      ],
+      "rating": 4.4,
+      "reviews_count": 33,
+      "reviews": [
+        {
+          "author": "PrintMaster",
+          "rating": 5,
+          "date": "2026-03-08",
+          "text": "Printed perfectly! Highly recommend."
+        }
+      ],
+      "source_url": "https://www.printables.com/model/1606785-harry-potter-wands"
+    },
+    {
+      "id": 18,
+      "category_id": 1,
+      "name": "Bow make up brush holder",
+      "price": 1500,
+      "image_url": "assets_images/model_18/model_18_main_img.webp",
+      "is_featured": false,
+      "is_best_seller": true,
+      "description": "A high-quality 3D printable model....",
+      "specs": {
+        "material": "PLA / PETG",
+        "supports": "Check description",
+        "print_time": "Varies"
+      },
+      "gallery": [
+        "assets_images/model_18/model_18_gallery_1.webp",
+        "assets_images/model_18/model_18_gallery_2.webp",
+        "assets_images/model_18/model_18_gallery_3.webp",
+        "assets_images/model_18/model_18_gallery_4.webp"
+      ],
+      "rating": 4.7,
+      "reviews_count": 19,
+      "reviews": [
+        {
+          "author": "PrintMaster",
+          "rating": 5,
+          "date": "2026-03-08",
+          "text": "Printed perfectly! Highly recommend."
+        }
+      ],
+      "source_url": "https://www.printables.com/model/1611897-bow-make-up-brush-holder"
+    }
+  ]
+}

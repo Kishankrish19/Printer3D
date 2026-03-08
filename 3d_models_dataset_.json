@@ -1,0 +1,304 @@
+{
+  "carousel_images": [
+    {
+      "id": 1,
+      "image_url": "D:/ReactJS/3DPrinting/Printing3D/models/model_1/gallery_1.jpg",
+      "display_order": 1
+    },
+    {
+      "id": 2,
+      "image_url": "D:/ReactJS/3DPrinting/Printing3D/models/model_2/gallery_1.jpg",
+      "display_order": 2
+    },
+    {
+      "id": 3,
+      "image_url": "D:/ReactJS/3DPrinting/Printing3D/models/model_3/gallery_1.jpg",
+      "display_order": 3
+    },
+    {
+      "id": 4,
+      "image_url": "D:/ReactJS/3DPrinting/Printing3D/models/model_4/gallery_1.jpg",
+      "display_order": 4
+    },
+    {
+      "id": 5,
+      "image_url": "D:/ReactJS/3DPrinting/Printing3D/models/model_5/gallery_1.jpg",
+      "display_order": 5
+    },
+    {
+      "id": 6,
+      "image_url": "D:/ReactJS/3DPrinting/Printing3D/models/model_6/gallery_1.jpg",
+      "display_order": 6
+    },
+    {
+      "id": 7,
+      "image_url": "D:/ReactJS/3DPrinting/Printing3D/models/model_7/gallery_1.jpg",
+      "display_order": 7
+    },
+    {
+      "id": 8,
+      "image_url": "D:/ReactJS/3DPrinting/Printing3D/models/model_8/gallery_1.jpg",
+      "display_order": 8
+    },
+    {
+      "id": 9,
+      "image_url": "D:/ReactJS/3DPrinting/Printing3D/models/model_9/gallery_1.jpg",
+      "display_order": 9
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "3D Printed Models",
+      "image_url": ""
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "category_id": 1,
+      "name": "Delonghi ECP Front Panel for 2.8\" LILYGO Screens",
+      "price": 2039,
+      "image_url": "D:/ReactJS/3DPrinting/Printing3D/models/model_1/gallery_1.jpg",
+      "is_featured": false,
+      "is_best_seller": false,
+      "description": "",
+      "specs": {
+        "height": "unknown",
+        "width": "unknown",
+        "material": "PLA",
+        "finish": "Matte"
+      },
+      "gallery": [
+        "D:/ReactJS/3DPrinting/Printing3D/models/model_1/gallery_1.jpg",
+        "D:/ReactJS/3DPrinting/Printing3D/models/model_1/gallery_2.jpg",
+        "D:/ReactJS/3DPrinting/Printing3D/models/model_1/gallery_3.jpg",
+        "D:/ReactJS/3DPrinting/Printing3D/models/model_1/gallery_4.jpg"
+      ],
+      "rating": 0,
+      "reviews_count": 0,
+      "reviews": [],
+      "stl_file": "",
+      "details_file": "D:/ReactJS/3DPrinting/Printing3D/models/model_1/details.txt"
+    },
+    {
+      "id": 2,
+      "category_id": 1,
+      "name": "Humidipot \u2013 3D Printable Humidifier and Plant Pot IN ONE",
+      "price": 2500,
+      "image_url": "D:/ReactJS/3DPrinting/Printing3D/models/model_2/gallery_1.jpg",
+      "is_featured": false,
+      "is_best_seller": false,
+      "description": "",
+      "specs": {
+        "height": "unknown",
+        "width": "unknown",
+        "material": "PLA",
+        "finish": "Matte"
+      },
+      "gallery": [
+        "D:/ReactJS/3DPrinting/Printing3D/models/model_2/gallery_1.jpg",
+        "D:/ReactJS/3DPrinting/Printing3D/models/model_2/gallery_2.jpg",
+        "D:/ReactJS/3DPrinting/Printing3D/models/model_2/gallery_3.jpg"
+      ],
+      "rating": 0,
+      "reviews_count": 0,
+      "reviews": [],
+      "stl_file": "",
+      "details_file": "D:/ReactJS/3DPrinting/Printing3D/models/model_2/details.txt"
+    },
+    {
+      "id": 3,
+      "category_id": 1,
+      "name": "Midnight Suspense Black Widow Rifle Marvel Rivals",
+      "price": 1525,
+      "image_url": "D:/ReactJS/3DPrinting/Printing3D/models/model_3/gallery_1.jpg",
+      "is_featured": false,
+      "is_best_seller": false,
+      "description": "",
+      "specs": {
+        "height": "unknown",
+        "width": "unknown",
+        "material": "PLA",
+        "finish": "Matte"
+      },
+      "gallery": [
+        "D:/ReactJS/3DPrinting/Printing3D/models/model_3/gallery_1.jpg",
+        "D:/ReactJS/3DPrinting/Printing3D/models/model_3/gallery_2.jpg",
+        "D:/ReactJS/3DPrinting/Printing3D/models/model_3/gallery_3.jpg",
+        "D:/ReactJS/3DPrinting/Printing3D/models/model_3/gallery_4.jpg",
+        "D:/ReactJS/3DPrinting/Printing3D/models/model_3/gallery_5.jpg"
+      ],
+      "rating": 0,
+      "reviews_count": 0,
+      "reviews": [],
+      "stl_file": "",
+      "details_file": "D:/ReactJS/3DPrinting/Printing3D/models/model_3/details.txt"
+    },
+    {
+      "id": 4,
+      "category_id": 1,
+      "name": "Cauldron",
+      "price": 645,
+      "image_url": "D:/ReactJS/3DPrinting/Printing3D/models/model_4/gallery_1.jpg",
+      "is_featured": false,
+      "is_best_seller": false,
+      "description": "",
+      "specs": {
+        "height": "unknown",
+        "width": "unknown",
+        "material": "PLA",
+        "finish": "Matte"
+      },
+      "gallery": [
+        "D:/ReactJS/3DPrinting/Printing3D/models/model_4/gallery_1.jpg",
+        "D:/ReactJS/3DPrinting/Printing3D/models/model_4/gallery_2.jpg",
+        "D:/ReactJS/3DPrinting/Printing3D/models/model_4/gallery_3.jpg",
+        "D:/ReactJS/3DPrinting/Printing3D/models/model_4/gallery_4.jpg",
+        "D:/ReactJS/3DPrinting/Printing3D/models/model_4/gallery_5.jpg"
+      ],
+      "rating": 0,
+      "reviews_count": 0,
+      "reviews": [],
+      "stl_file": "",
+      "details_file": "D:/ReactJS/3DPrinting/Printing3D/models/model_4/details.txt"
+    },
+    {
+      "id": 5,
+      "category_id": 1,
+      "name": "Weebo Alexa Housing",
+      "price": 1266,
+      "image_url": "D:/ReactJS/3DPrinting/Printing3D/models/model_5/gallery_1.jpg",
+      "is_featured": false,
+      "is_best_seller": false,
+      "description": "",
+      "specs": {
+        "height": "unknown",
+        "width": "unknown",
+        "material": "PLA",
+        "finish": "Matte"
+      },
+      "gallery": [
+        "D:/ReactJS/3DPrinting/Printing3D/models/model_5/gallery_1.jpg",
+        "D:/ReactJS/3DPrinting/Printing3D/models/model_5/gallery_2.jpg",
+        "D:/ReactJS/3DPrinting/Printing3D/models/model_5/gallery_3.jpg",
+        "D:/ReactJS/3DPrinting/Printing3D/models/model_5/gallery_4.jpg",
+        "D:/ReactJS/3DPrinting/Printing3D/models/model_5/gallery_5.jpg"
+      ],
+      "rating": 0,
+      "reviews_count": 0,
+      "reviews": [],
+      "stl_file": "",
+      "details_file": "D:/ReactJS/3DPrinting/Printing3D/models/model_5/details.txt"
+    },
+    {
+      "id": 6,
+      "category_id": 1,
+      "name": "Coffee Mug PI",
+      "price": 710,
+      "image_url": "D:/ReactJS/3DPrinting/Printing3D/models/model_6/gallery_1.jpg",
+      "is_featured": false,
+      "is_best_seller": false,
+      "description": "",
+      "specs": {
+        "height": "unknown",
+        "width": "unknown",
+        "material": "PLA",
+        "finish": "Matte"
+      },
+      "gallery": [
+        "D:/ReactJS/3DPrinting/Printing3D/models/model_6/gallery_1.jpg",
+        "D:/ReactJS/3DPrinting/Printing3D/models/model_6/gallery_2.jpg",
+        "D:/ReactJS/3DPrinting/Printing3D/models/model_6/gallery_3.jpg",
+        "D:/ReactJS/3DPrinting/Printing3D/models/model_6/gallery_4.jpg"
+      ],
+      "rating": 0,
+      "reviews_count": 0,
+      "reviews": [],
+      "stl_file": "",
+      "details_file": "D:/ReactJS/3DPrinting/Printing3D/models/model_6/details.txt"
+    },
+    {
+      "id": 7,
+      "category_id": 1,
+      "name": "Fire Dragon + 2-Headed Version! - Articulated - No supports - separated Eyes Version",
+      "price": 1805,
+      "image_url": "D:/ReactJS/3DPrinting/Printing3D/models/model_7/gallery_1.jpg",
+      "is_featured": false,
+      "is_best_seller": false,
+      "description": "",
+      "specs": {
+        "height": "unknown",
+        "width": "unknown",
+        "material": "PLA",
+        "finish": "Matte"
+      },
+      "gallery": [
+        "D:/ReactJS/3DPrinting/Printing3D/models/model_7/gallery_1.jpg",
+        "D:/ReactJS/3DPrinting/Printing3D/models/model_7/gallery_2.jpg",
+        "D:/ReactJS/3DPrinting/Printing3D/models/model_7/gallery_3.jpg"
+      ],
+      "rating": 0,
+      "reviews_count": 0,
+      "reviews": [],
+      "stl_file": "",
+      "details_file": "D:/ReactJS/3DPrinting/Printing3D/models/model_7/details.txt"
+    },
+    {
+      "id": 8,
+      "category_id": 1,
+      "name": "Triceratops Keychain + Figurine",
+      "price": 1740,
+      "image_url": "D:/ReactJS/3DPrinting/Printing3D/models/model_8/gallery_1.jpg",
+      "is_featured": false,
+      "is_best_seller": false,
+      "description": "",
+      "specs": {
+        "height": "unknown",
+        "width": "unknown",
+        "material": "PLA",
+        "finish": "Matte"
+      },
+      "gallery": [
+        "D:/ReactJS/3DPrinting/Printing3D/models/model_8/gallery_1.jpg",
+        "D:/ReactJS/3DPrinting/Printing3D/models/model_8/gallery_2.jpg",
+        "D:/ReactJS/3DPrinting/Printing3D/models/model_8/gallery_3.jpg",
+        "D:/ReactJS/3DPrinting/Printing3D/models/model_8/gallery_4.jpg",
+        "D:/ReactJS/3DPrinting/Printing3D/models/model_8/gallery_5.jpg"
+      ],
+      "rating": 0,
+      "reviews_count": 0,
+      "reviews": [],
+      "stl_file": "",
+      "details_file": "D:/ReactJS/3DPrinting/Printing3D/models/model_8/details.txt"
+    },
+    {
+      "id": 9,
+      "category_id": 1,
+      "name": "Dragon Skull",
+      "price": 2722,
+      "image_url": "D:/ReactJS/3DPrinting/Printing3D/models/model_9/gallery_1.jpg",
+      "is_featured": false,
+      "is_best_seller": false,
+      "description": "",
+      "specs": {
+        "height": "unknown",
+        "width": "unknown",
+        "material": "PLA",
+        "finish": "Matte"
+      },
+      "gallery": [
+        "D:/ReactJS/3DPrinting/Printing3D/models/model_9/gallery_1.jpg",
+        "D:/ReactJS/3DPrinting/Printing3D/models/model_9/gallery_2.jpg",
+        "D:/ReactJS/3DPrinting/Printing3D/models/model_9/gallery_3.jpg",
+        "D:/ReactJS/3DPrinting/Printing3D/models/model_9/gallery_4.jpg",
+        "D:/ReactJS/3DPrinting/Printing3D/models/model_9/gallery_5.jpg"
+      ],
+      "rating": 0,
+      "reviews_count": 0,
+      "reviews": [],
+      "stl_file": "",
+      "details_file": "D:/ReactJS/3DPrinting/Printing3D/models/model_9/details.txt"
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+/* =========================================
+   GLOBAL RESET & FONTS
+========================================= */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* =========================================
+   MAIN WRAPPER - LIGHT PREMIUM THEME
+========================================= */
+.premium-auth-wrapper {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  background-color: #F3F4F6; /* Very soft, cool gray background */
+  font-family: 'Inter', 'Helvetica Neue', sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* =========================================
+   SHOWCASE LAYER (The Background Text)
+========================================= */
+.showcase-layer {
+  position: absolute;
+  width: 100%;
+  max-width: 1200px;
+  height: 100%;
+  display: flex;
+  z-index: 1;
+}
+
+.showcase-panel {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 5%;
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+/* Align text dynamically */
+.left-panel { align-items: flex-start; text-align: left; }
+.right-panel { align-items: flex-end; text-align: right; }
+
+.showcase-panel h1 {
+  font-size: 3.5rem;
+  line-height: 1.1;
+  color: #111827; /* Near black */
+  margin-bottom: 1rem;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+.showcase-panel p {
+  font-size: 1.1rem;
+  color: #6B7280; /* Elegant medium gray */
+  max-width: 380px;
+  line-height: 1.6;
+}
+
+/* Show/Hide background text based on state */
+.premium-auth-wrapper.is-login .left-panel { opacity: 1; transform: translateX(0); }
+.premium-auth-wrapper.is-login .right-panel { opacity: 0; transform: translateX(40px); pointer-events: none; }
+
+.premium-auth-wrapper.is-signup .left-panel { opacity: 0; transform: translateX(-40px); pointer-events: none; }
+.premium-auth-wrapper.is-signup .right-panel { opacity: 1; transform: translateX(0); }
+/* =========================================
+   THE FLOATING CARD (The Unique Animation)
+========================================= */
+.floating-form-card {
+  position: absolute;
+  left: calc(50% + 5%); 
+  width: 420px;
+  min-height: 640px; /* INCREASED: Was 550px, now taller to fit Register form */
+  background: #FFFFFF;
+  border-radius: 24px;
+  z-index: 10;
+  
+  /* The Magic: A tactile, bouncy ease curve */
+  transition: all 0.8s cubic-bezier(0.68, -0.15, 0.265, 1.15);
+  
+  /* Premium soft shadow */
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.06), 0 1px 3px rgba(0,0,0,0.02);
+  border: 1px solid rgba(0, 0, 0, 0.04);
+  overflow: hidden;
+}
+
+
+/* When switching to SIGNUP, move card to the Left */
+.premium-auth-wrapper.is-signup .floating-form-card {
+  left: calc(15%); /* Moves to left side */
+  
+  /* Simulate "lifting" off the page during movement by scaling down slightly and dropping the shadow */
+  animation: tactileGlide 0.8s cubic-bezier(0.68, -0.15, 0.265, 1.15) forwards;
+}
+
+/* Smooth scale animation to make it feel physical */
+@keyframes tactileGlide {
+  0% { transform: scale(1); box-shadow: 0 20px 40px rgba(0,0,0,0.06); }
+  50% { transform: scale(0.95); box-shadow: 0 30px 60px rgba(0,0,0,0.12); }
+  100% { transform: scale(1); box-shadow: 0 20px 40px rgba(0,0,0,0.06); }
+}
+
+/* Apply the same animation when going back to LOGIN */
+.premium-auth-wrapper.is-login .floating-form-card {
+  animation: tactileGlide 0.8s cubic-bezier(0.68, -0.15, 0.265, 1.15) forwards;
+}
+
+/* =========================================
+   FORM CONTENT CROSSFADE
+========================================= */
+.form-content {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  transition: opacity 0.4s ease, transform 0.5s ease;
+}
+
+.form-content h2 { margin: 0; font-size: 1.8rem; color: #111827; font-weight: 600; }
+.subtitle { color: #6B7280; font-size: 0.9rem; margin-top: 6px; margin-bottom: 24px; }
+
+/* Crossfade Logic */
+.premium-auth-wrapper.is-login .login-content { opacity: 1; transform: translateX(0); pointer-events: auto; }
+.premium-auth-wrapper.is-login .signup-content { opacity: 0; transform: translateX(-20px); pointer-events: none; }
+
+.premium-auth-wrapper.is-signup .login-content { opacity: 0; transform: translateX(20px); pointer-events: none; }
+.premium-auth-wrapper.is-signup .signup-content { opacity: 1; transform: translateX(0); pointer-events: auto; }
+
+/* =========================================
+   INPUTS & BUTTONS (Stark, Minimalist)
+========================================= */
+.auth-form { display: flex; flex-direction: column; gap: 16px; }
+.input-row { display: flex; gap: 12px; }
+.input-row .input-group { flex: 1; }
+
+.input-group { display: flex; flex-direction: column; }
+.input-group label { font-size: 0.8rem; font-weight: 500; color: #4B5563; margin-bottom: 6px; }
+.input-group input {
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid #E5E7EB;
+  background: #F9FAFB;
+  font-size: 0.95rem;
+  color: #111827;
+  transition: all 0.2s ease;
+  outline: none;
+}
+.input-group input:focus {
+  background: #FFFFFF;
+  border-color: #111827;
+  box-shadow: 0 0 0 3px rgba(17, 24, 39, 0.08);
+}
+
+/* Primary Black Button */
+.primary-btn {
+  margin-top: 8px;
+  padding: 14px;
+  border-radius: 8px;
+  background: #111827; /* Deep Charcoal/Black */
+  color: #FFFFFF;
+  font-weight: 600;
+  font-size: 1rem;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+.primary-btn:hover { background: #000000; }
+.primary-btn:active { transform: scale(0.98); }
+
+/* Google Button */
+.google-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px;
+  border-radius: 8px;
+  background: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  color: #374151;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.google-btn:hover { background: #F9FAFB; border-color: #D1D5DB; }
+.google-icon { width: 20px; height: 20px; }
+
+/* Dividers & Text */
+.auth-divider { display: flex; align-items: center; margin: 20px 0; color: #9CA3AF; font-size: 0.8rem; }
+.auth-divider::before, .auth-divider::after { content: ''; flex: 1; border-bottom: 1px solid #E5E7EB; }
+.auth-divider::before { margin-right: 15px; } .auth-divider::after { margin-left: 15px; }
+
+.status-message { margin-top: 12px; font-size: 0.85rem; color: #B91C1C; background: #FEE2E2; padding: 10px; border-radius: 6px; text-align: center; }
+
+.switch-prompt { margin-top: 24px; text-align: center; font-size: 0.9rem; color: #6B7280; }
+.switch-prompt span { color: #111827; font-weight: 600; cursor: pointer; text-decoration: underline; text-decoration-color: transparent; transition: text-decoration-color 0.2s ease; }
+.switch-prompt span:hover { text-decoration-color: #111827; }
+
+/* =========================================
+   MOBILE RESPONSIVENESS
+========================================= */
+@media screen and (max-width: 900px) {
+  .showcase-layer { display: none; /* Hide text on mobile */ }
+  
+  .floating-form-card {
+    position: relative; left: 0 !important;
+    width: 100%; max-width: 420px;
+    box-shadow: none; border: none; background: transparent;
+    animation: none !important; transition: none;
+  }
+
+  .form-content { padding: 20px; }
+  
+  /* Make backgrounds white for mobile instead of gray */
+  .premium-auth-wrapper { background: #FFFFFF; }
+}

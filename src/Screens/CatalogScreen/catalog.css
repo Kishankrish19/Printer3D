@@ -1,0 +1,177 @@
+/* =========================================
+   CATALOG PAGE LAYOUT
+========================================= */
+.catalog-page-wrapper {
+  background-color: var(--bg-main);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.catalog-header {
+  background: var(--bg-section-alt);
+  padding: 4rem 4%;
+  text-align: center;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.catalog-header h1 {
+  font-size: 3rem;
+  font-weight: 900;
+  color: var(--text-main);
+  margin-bottom: 0.5rem;
+}
+
+.catalog-header p {
+  color: var(--text-muted);
+  font-size: 1.1rem;
+}
+
+/* =========================================
+   MAIN CONTENT & SIDEBAR
+========================================= */
+.catalog-container {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 3rem;
+  max-width: 1500px;
+  width: 92%;
+  margin: 4rem auto 5rem;
+  align-items: start;
+}
+
+.catalog-sidebar {
+  background: var(--bg-card);
+  padding: 2rem;
+  border-radius: 20px;
+  border: 1px solid var(--border-color);
+  position: sticky;
+  top: 100px;
+}
+
+.filter-group {
+  margin-bottom: 2rem;
+}
+
+.filter-group:last-child {
+  margin-bottom: 0;
+}
+
+.filter-title {
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--text-main);
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Search Bar */
+.catalog-search {
+  display: flex;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.2);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 10px 16px;
+  transition: all 0.2s;
+}
+
+[data-theme='light'] .catalog-search {
+  background: rgba(255, 255, 255, 0.5);
+}
+
+.catalog-search:focus-within {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.15);
+}
+
+.catalog-search input {
+  background: transparent;
+  border: none;
+  color: var(--text-main);
+  width: 100%;
+  font-size: 0.95rem;
+  outline: none;
+  margin-left: 8px;
+}
+
+/* Category Toggles */
+.category-filter-btn {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  border: none;
+  color: var(--text-muted);
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 10px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+  margin-bottom: 0.5rem;
+}
+
+.category-filter-btn:hover {
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--text-main);
+}
+
+.category-filter-btn.active {
+  background: rgba(14, 165, 233, 0.15);
+  color: var(--primary);
+  border-left: 3px solid var(--primary);
+  border-radius: 0 8px 8px 0;
+}
+
+/* =========================================
+   CATALOG GRID
+========================================= */
+.catalog-main .products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 2.5rem;
+}
+
+.no-results {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: var(--bg-card);
+  border-radius: 20px;
+  border: 1px dashed var(--border-color);
+}
+
+.no-results .material-symbols-outlined {
+  font-size: 4rem;
+  color: var(--text-muted);
+  opacity: 0.5;
+  margin-bottom: 1rem;
+}
+
+.no-results h2 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+  color: var(--text-main);
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+@media (max-width: 1024px) {
+  .catalog-container {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  .catalog-sidebar {
+    position: relative;
+    top: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .catalog-header { padding: 3rem 2rem; }
+  .catalog-header h1 { font-size: 2.2rem; }
+  .catalog-container { margin: 2rem auto 4rem; }
+}

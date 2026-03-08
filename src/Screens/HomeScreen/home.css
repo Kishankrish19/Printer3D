@@ -1,0 +1,639 @@
+/* =========================================
+   GLOBAL VARIABLES & SETUP
+========================================= */
+:root {
+  --bg-main: #050914;
+  --bg-section-alt: #0a0f24;
+  --bg-card: #111827;
+  --border-color: rgba(255, 255, 255, 0.08);
+  --primary: red;
+  
+  --primary-hover: #0284c7;
+  --text-main: #f8fafc;
+  --text-muted: #94a3b8;
+}
+
+body {
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  font-family: 'Inter', system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Material Symbols alignment fix */
+.material-symbols-outlined {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+/* =========================================
+   NAVIGATION
+========================================= */
+.home-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 4%;
+  background: rgba(5, 9, 20, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--border-color);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.brand-icon {
+  font-size: 2rem;
+  color: var(--primary);
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin: 0;
+}
+
+.nav-links {
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-links a {
+  color: var(--text-muted);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover {
+  color: var(--primary);
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* 1. PERFECT CIRCLE BUTTONS (No more clipping!) */
+.icon-btn, .carousel-control, .add-cart-btn {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border-color);
+  color: var(--text-main);
+  border-radius: 50% !important; /* Back to perfect circles */
+  width: 44px !important;
+  height: 44px !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0 !important; 
+  cursor: pointer;
+  transition: all 0.2s;
+  padding: 0;
+  overflow: visible !important; /* THIS IS THE MAGIC LINE. It stops the badge from being cut off */
+  position: relative; 
+}
+
+/* 2. PERFECT CIRCLE BADGE */
+.cart-badge {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  background: #ef4444; /* Alert Red */
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 800;
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50% !important; /* Perfect circle */
+  border: 2px solid var(--bg-main); /* Creates a nice cutout gap */
+  z-index: 10;
+}
+.icon-btn:hover {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.outline-btn {
+  background: cornflowerblue;
+  border: 1px solid var(--border-color);
+  /* color: var(--text-main); */
+  border-radius: 8px;
+  height: 44px;              /* ADD THIS */
+  padding: 0 16px;           /* CHANGE FROM 8px 16px */
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;             /* ADD */
+  align-items: center;       /* ADD */
+  justify-content: center;   /* ADD */
+  transition: all 0.2s;
+  margin-top: 8px;
+}
+.outline-btn:hover {
+  background: rgba(255, 255, 255, 0.05);
+  border-color: var(--primary);
+}
+.primary-btn {
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  height: 44px;              /* ADD THIS */
+  padding: 0 18px;           /* CHANGE FROM 12px 24px */
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;             /* ADD */
+  align-items: center;       /* ADD */
+  justify-content: center;   /* ADD */
+  gap: 8px;
+}
+
+.primary-btn:hover {
+  background: var(--primary-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(14, 165, 233, 0.3);
+}
+
+/* =========================================
+   HERO CAROUSEL
+========================================= */
+.hero-section {
+  position: relative;
+  width: 92%;
+  max-width: 1400px;
+  margin: 2rem auto;
+  height: 500px;
+  border-radius: 24px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  background: #000;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+}
+
+.hero-bg-image {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  object-fit: cover;
+  opacity: 0.6;
+  z-index: 0;
+}
+
+/* Gradient overlay so text is ALWAYS readable */
+.hero-section::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.2) 100%);
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 10;
+  padding: 4rem;
+  max-width: 650px;
+}
+
+.hero-badge {
+  background: rgba(14, 165, 233, 0.15);
+  color: var(--primary);
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  border: 1px solid rgba(14, 165, 233, 0.3);
+  display: inline-block;
+  margin-bottom: 1.5rem;
+}
+
+.hero-content h1 {
+  font-size: 3.5rem;
+  font-weight: 900;
+  line-height: 1.1;
+  margin-bottom: 1rem;
+}
+
+.highlight {
+  color: var(--primary);
+}
+
+.hero-content p {
+  font-size: 1.15rem;
+  color: #cbd5e1;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+.carousel-control {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(8px);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  cursor: pointer;
+  z-index: 20;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.carousel-control.prev { left: 20px; }
+.carousel-control.next { right: 20px; }
+.carousel-control:hover { 
+  background: var(--primary); 
+  border-color: var(--primary);
+  transform: translateY(-50%) scale(1.1);
+}
+
+/* =========================================
+   SECTIONS & GRIDS
+========================================= */
+.categories-section, .products-section {
+  padding: 5rem 4%;
+  max-width: 1500px;
+  margin: 0 auto;
+}
+
+.alt-bg {
+  background-color: var(--bg-section-alt);
+  border-top: 1px solid var(--border-color);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.section-header {
+  margin-bottom: 3rem;
+  text-align: left;
+}
+
+.section-header h2 {
+  font-size: 2.2rem;
+  font-weight: 900;
+  margin-bottom: 0.5rem;
+}
+
+.section-header p {
+  color: var(--text-muted);
+  font-size: 1.1rem;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 2.5rem;
+}
+
+/* =========================================
+   CARDS (Categories & Products)
+========================================= */
+.category-card, .product-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 20px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  display: flex;
+  flex-direction: column;
+}
+
+.category-card:hover, .product-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(255, 255, 255, 0.15);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+.product-image-wrapper, .category-card img {
+  width: 100%;
+  height: 260px; /* Fixed height forces grid alignment */
+  position: relative;
+  overflow: hidden;
+  background-color: #000;
+}
+
+.product-image-wrapper img, .category-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Ensures images fill the box without stretching */
+  transition: transform 0.6s ease;
+}
+
+.product-card:hover .product-image-wrapper img,
+.category-card:hover img {
+  transform: scale(1.08);
+}
+
+.product-badge {
+  position: absolute;
+  top: 16px; left: 16px;
+  background: var(--primary);
+  color: white;
+  font-size: 0.7rem;
+  font-weight: 800;
+  padding: 6px 12px;
+  border-radius: 8px;
+  z-index: 2;
+  letter-spacing: 1px;
+}
+
+.product-details, .category-info {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1; /* Pushes bottom content down uniformly */
+  justify-content: space-between;
+}
+
+.category-info h3 {
+  text-align: center;
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.product-details h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  line-height: 1.4;
+  color: #fff;
+}
+
+.product-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto; /* Always sits at the bottom of the card */
+}
+
+.price {
+  font-size: 1.4rem;
+  font-weight: 900;
+  color: var(--primary);
+}
+
+.add-cart-btn {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--border-color);
+  color: var(--text-main);
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.add-cart-btn:hover {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #fff;
+  transform: scale(1.1);
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+.home-footer {
+  background: #02040a;
+  border-top: 1px solid var(--border-color);
+  padding: 4rem 4% 2rem;
+  margin-top: 4rem;
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 4rem;
+  margin-bottom: 4rem;
+  max-width: 1400px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.footer-brand p {
+  color: var(--text-muted);
+  line-height: 1.6;
+  max-width: 300px;
+}
+
+.footer-links h4, .footer-contact h4 {
+  color: #fff;
+  margin-bottom: 1.5rem;
+  font-size: 1.1rem;
+}
+
+.footer-links a, .footer-contact p {
+  display: block;
+  color: var(--text-muted);
+  text-decoration: none;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+  transition: color 0.2s;
+}
+
+.footer-links a:hover {
+  color: var(--primary);
+}
+
+.footer-bottom {
+  border-top: 1px solid var(--border-color);
+  padding-top: 2rem;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+/* =========================================
+   SKELETON LOADING ANIMATION
+========================================= */
+.skeleton-box {
+  background: var(--bg-card);
+  background-image: linear-gradient(
+    90deg, 
+    rgba(255, 255, 255, 0) 0, 
+    rgba(255, 255, 255, 0.04) 20%, 
+    rgba(255, 255, 255, 0) 40%, 
+    rgba(255, 255, 255, 0) 100%
+  );
+  background-size: 800px 100%;
+  animation: shimmer 1.5s infinite linear;
+  border-radius: 20px;
+  border: 1px solid var(--border-color);
+}
+
+@keyframes shimmer {
+  0% { background-position: -400px 0; }
+  100% { background-position: 400px 0; }
+}
+
+/* Specific Skeleton Sizes */
+.skel-hero { width: 92%; max-width: 1400px; height: 500px; margin: 2rem auto; }
+.skel-card { height: 380px; }
+.skel-title { width: 200px; height: 32px; border-radius: 8px; margin-bottom: 3rem; }
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+@media (max-width: 1024px) {
+  .hero-content h1 { font-size: 2.8rem; }
+  .footer-content { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 768px) {
+  .home-nav { padding: 1rem 4%; }
+  .nav-links { display: none; /* Hide links on mobile for now */ }
+  .hero-section { width: 100%; border-radius: 0; margin: 0; height: 400px; }
+  .hero-content { padding: 2rem; }
+  .hero-content h1 { font-size: 2.2rem; }
+  .hero-content p { font-size: 1rem; }
+  .footer-content { grid-template-columns: 1fr; gap: 2rem; }
+}
+
+/* 2. FIX THE SQUISHED NAVBAR & CAROUSEL BUTTONS (Update this in home.css) */
+.icon-btn, .carousel-control, .add-cart-btn {
+  width: 44px;
+  height: 44px;
+  padding: 0; /* Removes stray padding that warps the shape */
+  border-radius: 50% !important; /* Forces a perfect circle */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0; /* PREVENTS the navbar from squeezing it into an oval */
+  overflow: hidden;
+}
+
+
+/* =========================================
+   SIDE DRAWER & MENU ICON
+========================================= */
+.menu-icon {
+  font-size: 1.8rem;
+  color: var(--text-main);
+  margin-right: 8px;
+  padding: 6px;
+  border-radius: 8px;
+  transition: all 0.2s;
+}
+
+.menu-icon:hover {
+  background: rgba(14, 165, 233, 0.1);
+  color: var(--primary);
+}
+
+.drawer-overlay {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100vw; height: 100vh;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  z-index: 2000;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+}
+
+.drawer-overlay.open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.side-drawer {
+  position: fixed;
+  top: 0; left: -320px; /* Hidden off screen */
+  width: 320px;
+  height: 100vh;
+  background: var(--bg-card);
+  border-right: 1px solid var(--border-color);
+  z-index: 2001;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 10px 0 30px rgba(0, 0, 0, 0.3);
+}
+
+.side-drawer.open {
+  transform: translateX(320px); /* Slides in */
+}
+
+.drawer-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.drawer-header h2 {
+  font-size: 1.2rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.drawer-content {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.drawer-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  border-radius: 10px; /* Squared aesthetic */
+  color: var(--text-main);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  border: 1px solid transparent;
+}
+
+.drawer-item:hover {
+  background: rgba(14, 165, 233, 0.1);
+  border-color: rgba(14, 165, 233, 0.3);
+  color: var(--primary);
+}
+
+.drawer-item .material-symbols-outlined {
+  font-size: 1.4rem;
+}
